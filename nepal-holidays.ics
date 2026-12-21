@@ -1,0 +1,1492 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//nepali-patro-ics//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Nepal Holidays
+X-WR-CALDESC:Public holidays and festivals of Nepal. * = provisional (compu
+ ted)
+X-WR-TIMEZONE:Asia/Kathmandu
+X-APPLE-CALENDAR-COLOR:#003893
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+X-PUBLISHED-TTL:P7D
+BEGIN:VEVENT
+UID:20260414-nepali-new-year@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20260414
+DTEND;VALUE=DATE:20260415
+SUMMARY:Nepali New Year
+DESCRIPTION:Public holiday\nBS 2083 Baisakh 1\nSource: Government of Nepal 
+ notice for 2083
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20260501-buddha-jayanti---ubhauli@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:Buddha Jayanti / Ubhauli
+DESCRIPTION:Public holiday\nBS 2083 Baisakh 18\nSource: Government of Nepal
+  notice for 2083
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20260501-international-workers--day@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:International Workers' Day
+DESCRIPTION:Public holiday\nBS 2083 Baisakh 18\nSource: Government of Nepal
+  notice for 2083
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20260529-republic-day@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20260529
+DTEND;VALUE=DATE:20260530
+SUMMARY:Republic Day
+DESCRIPTION:Public holiday\nBS 2083 Jestha 15\nSource: Government of Nepal 
+ notice for 2083
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20260717-shrawan-sankranti@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20260717
+DTEND;VALUE=DATE:20260718
+SUMMARY:Shrawan Sankranti
+DESCRIPTION:Festival / observance (not a public holiday)\nBS 2083 Shrawan 1
+ \nComputed from the lunar calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20260729-guru-purnima@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20260729
+DTEND;VALUE=DATE:20260730
+SUMMARY:Guru Purnima
+DESCRIPTION:Festival / observance (not a public holiday)\nBS 2083 Shrawan 1
+ 3\nComputed from the lunar calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20260811-ghanta-karna@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20260811
+DTEND;VALUE=DATE:20260812
+SUMMARY:Ghanta Karna
+DESCRIPTION:Festival / observance (not a public holiday)\nBS 2083 Shrawan 2
+ 6\nComputed from the lunar calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20260817-naag-panchami@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20260817
+DTEND;VALUE=DATE:20260818
+SUMMARY:Naag Panchami
+DESCRIPTION:Festival / observance (not a public holiday)\nBS 2083 Bhadra 1\
+ nComputed from the lunar calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20260828-janai-purnima---raksha-bandhan@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20260829
+SUMMARY:Janai Purnima / Raksha Bandhan
+DESCRIPTION:Public holiday\nBS 2083 Bhadra 12\nSource: Government of Nepal 
+ notice for 2083
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20260829-gai-jatra@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20260829
+DTEND;VALUE=DATE:20260830
+SUMMARY:Gai Jatra (Kathmandu Valley & Newar community)
+DESCRIPTION:Public holiday\nBS 2083 Bhadra 13\nSource: Government of Nepal 
+ notice for 2083
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20260904-gaura-parva@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20260904
+DTEND;VALUE=DATE:20260905
+SUMMARY:Gaura Parva (observing communities)
+DESCRIPTION:Public holiday\nBS 2083 Bhadra 19\nSource: Government of Nepal 
+ notice for 2083
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20260904-shree-krishna-janmashtami@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20260904
+DTEND;VALUE=DATE:20260905
+SUMMARY:Shree Krishna Janmashtami
+DESCRIPTION:Public holiday\nBS 2083 Bhadra 19\nSource: Government of Nepal 
+ notice for 2083
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20260911-kushe-aunsi--father-s-day@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260912
+SUMMARY:Kushe Aunsi (Father's Day)
+DESCRIPTION:Festival / observance (not a public holiday)\nBS 2083 Bhadra 26
+ \nComputed from the lunar calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20260914-haritalika-teej@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20260914
+DTEND;VALUE=DATE:20260915
+SUMMARY:Haritalika Teej (women)
+DESCRIPTION:Public holiday\nBS 2083 Bhadra 29\nSource: Government of Nepal 
+ notice for 2083
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20260916-rishi-panchami@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:Rishi Panchami
+DESCRIPTION:Festival / observance (not a public holiday)\nBS 2083 Bhadra 31
+ \nComputed from the lunar calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20260919-constitution-day@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+SUMMARY:Constitution Day
+DESCRIPTION:Public holiday\nBS 2083 Ashwin 3\nSource: Government of Nepal n
+ otice for 2083
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20260925-indra-jatra@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20260925
+DTEND;VALUE=DATE:20260926
+SUMMARY:Indra Jatra (Kathmandu Valley)
+DESCRIPTION:Public holiday\nBS 2083 Ashwin 9\nSource: Government of Nepal n
+ otice for 2083
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261004-jitiya-parva@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20261004
+DTEND;VALUE=DATE:20261005
+SUMMARY:Jitiya Parva (women who observe it)
+DESCRIPTION:Public holiday\nBS 2083 Ashwin 18\nSource: Government of Nepal 
+ notice for 2083
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261011-ghatasthapana@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+SUMMARY:Ghatasthapana
+DESCRIPTION:Public holiday\nBS 2083 Ashwin 25\nSource: Government of Nepal 
+ notice for 2083
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261017-dashain--fulpati@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:Dashain: Fulpati
+DESCRIPTION:Public holiday\nBS 2083 Ashwin 31\nSource: Government of Nepal 
+ notice for 2083
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261018-dashain-holiday@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:Dashain holiday
+DESCRIPTION:Public holiday\nBS 2083 Kartik 1\nSource: Government of Nepal n
+ otice for 2083
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261019-dashain--maha-ashtami@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261020
+SUMMARY:Dashain: Maha Ashtami
+DESCRIPTION:Public holiday\nBS 2083 Kartik 2\nSource: Government of Nepal n
+ otice for 2083
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261020-dashain--maha-navami@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+SUMMARY:Dashain: Maha Navami
+DESCRIPTION:Public holiday\nBS 2083 Kartik 3\nSource: Government of Nepal n
+ otice for 2083
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261021-dashain--vijaya-dashami--tika@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261022
+SUMMARY:Dashain: Vijaya Dashami (Tika)
+DESCRIPTION:Public holiday\nBS 2083 Kartik 4\nSource: Government of Nepal n
+ otice for 2083
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261022-dashain--ekadashi@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20261022
+DTEND;VALUE=DATE:20261023
+SUMMARY:Dashain: Ekadashi
+DESCRIPTION:Public holiday\nBS 2083 Kartik 5\nSource: Government of Nepal n
+ otice for 2083
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261023-dashain--dwadashi@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:Dashain: Dwadashi
+DESCRIPTION:Public holiday\nBS 2083 Kartik 6\nSource: Government of Nepal n
+ otice for 2083
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261026-kojagrat-purnima@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+SUMMARY:Kojagrat Purnima
+DESCRIPTION:Festival / observance (not a public holiday)\nBS 2083 Kartik 9\
+ nComputed from the lunar calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261107-tihar--kag-tihar@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:Tihar: Kag Tihar
+DESCRIPTION:Festival / observance (not a public holiday)\nBS 2083 Kartik 21
+ \nComputed from the lunar calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261108-tihar--kukur-tihar@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:Tihar: Kukur Tihar
+DESCRIPTION:Festival / observance (not a public holiday)\nBS 2083 Kartik 22
+ \nComputed from the lunar calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261108-tihar--laxmi-puja@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:Tihar: Laxmi Puja
+DESCRIPTION:Public holiday\nBS 2083 Kartik 22\nSource: Government of Nepal 
+ notice for 2083
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261109-tihar-holiday@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:Tihar holiday
+DESCRIPTION:Public holiday\nBS 2083 Kartik 23\nSource: Government of Nepal 
+ notice for 2083
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261110-tihar--govardhan-puja---mha-puja@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:Tihar: Govardhan Puja / Mha Puja
+DESCRIPTION:Public holiday\nBS 2083 Kartik 24\nSource: Government of Nepal 
+ notice for 2083
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261111-falgunanda-jayanti@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+SUMMARY:Falgunanda Jayanti (Kirat followers)
+DESCRIPTION:Public holiday\nBS 2083 Kartik 25\nSource: Government of Nepal 
+ notice for 2083
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261111-tihar--bhai-tika@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+SUMMARY:Tihar: Bhai Tika
+DESCRIPTION:Public holiday\nBS 2083 Kartik 25\nSource: Government of Nepal 
+ notice for 2083
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261112-tihar-holiday@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:Tihar holiday
+DESCRIPTION:Public holiday\nBS 2083 Kartik 26\nSource: Government of Nepal 
+ notice for 2083
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261115-chhath-parva@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:Chhath Parva
+DESCRIPTION:Public holiday\nBS 2083 Kartik 29\nSource: Government of Nepal 
+ notice for 2083
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261203-international-day-of-persons-with-disabilities@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:International Day of Persons with Disabilities (employees with disa
+ bilities)
+DESCRIPTION:Public holiday\nBS 2083 Mangsir 17\nSource: Government of Nepal
+  notice for 2083
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-dhanya-purnima---udhauli---yomari-punhi@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Dhanya Purnima / Udhauli / Yomari Punhi
+DESCRIPTION:Public holiday\nBS 2083 Poush 9\nSource: Government of Nepal no
+ tice for 2083
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-christmas-day@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday\nBS 2083 Poush 10\nSource: Government of Nepal n
+ otice for 2083
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-dura-mhaipru-nakuma@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Dura Mhaipru Nakuma (Dura community)
+DESCRIPTION:Public holiday\nBS 2083 Poush 15\nSource: Government of Nepal n
+ otice for 2083
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-tamu-lhosar@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Tamu Lhosar
+DESCRIPTION:Public holiday\nBS 2083 Poush 15\nSource: Government of Nepal n
+ otice for 2083
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270111-prithvi-jayanti---national-unity-day@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Prithvi Jayanti / National Unity Day
+DESCRIPTION:Public holiday\nBS 2083 Poush 27\nSource: Government of Nepal n
+ otice for 2083
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270115-maghe-sankranti---maghi@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Maghe Sankranti / Maghi
+DESCRIPTION:Public holiday\nBS 2083 Magh 1\nSource: Government of Nepal not
+ ice for 2083
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270130-martyrs--day@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Martyrs' Day
+DESCRIPTION:Public holiday\nBS 2083 Magh 16\nSource: Government of Nepal no
+ tice for 2083
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270207-sonam-lhosar@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Sonam Lhosar
+DESCRIPTION:Public holiday\nBS 2083 Magh 24\nSource: Government of Nepal no
+ tice for 2083
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270211-basanta-panchami@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Basanta Panchami (educational institutions)
+DESCRIPTION:Public holiday\nBS 2083 Magh 28\nSource: Government of Nepal no
+ tice for 2083
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270219-national-democracy-day@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:National Democracy Day
+DESCRIPTION:Public holiday\nBS 2083 Falgun 7\nSource: Government of Nepal n
+ otice for 2083
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270306-maha-shivaratri@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Maha Shivaratri
+DESCRIPTION:Public holiday\nBS 2083 Falgun 22\nSource: Government of Nepal 
+ notice for 2083
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270308-international-women-s-day@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:International Women's Day
+DESCRIPTION:Public holiday\nBS 2083 Falgun 24\nSource: Government of Nepal 
+ notice for 2083
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270309-gyalpo-lhosar@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Gyalpo Lhosar
+DESCRIPTION:Public holiday\nBS 2083 Falgun 25\nSource: Government of Nepal 
+ notice for 2083
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270321-fagu-purnima--holi---hills@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Fagu Purnima (Holi)\, hills (hill & mountain districts)
+DESCRIPTION:Public holiday\nBS 2083 Chaitra 7\nSource: Government of Nepal 
+ notice for 2083
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270322-fagu-purnima--holi---terai@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Fagu Purnima (Holi)\, Terai (Terai districts)
+DESCRIPTION:Public holiday\nBS 2083 Chaitra 8\nSource: Government of Nepal 
+ notice for 2083
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270406-ghode-jatra@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:Ghode Jatra (Kathmandu Valley)
+DESCRIPTION:Public holiday\nBS 2083 Chaitra 23\nSource: Government of Nepal
+  notice for 2083
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270414-chaite-dashain@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:Chaite Dashain
+DESCRIPTION:Festival / observance (not a public holiday)\nBS 2084 Baisakh 1
+ \nComputed from the lunar calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270414-nepali-new-year@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:Nepali New Year
+DESCRIPTION:Public holiday\nBS 2084 Baisakh 1\nFixed date
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270415-ram-navami@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Ram Navami
+DESCRIPTION:Festival / observance (not a public holiday)\nBS 2084 Baisakh 2
+ \nComputed from the lunar calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270501-international-workers--day@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:International Workers' Day
+DESCRIPTION:Public holiday\nBS 2084 Baisakh 18\nFixed date
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270506-mata-tirtha-aunsi--mother-s-day@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:Mata Tirtha Aunsi (Mother's Day)
+DESCRIPTION:Festival / observance (not a public holiday)\nBS 2084 Baisakh 2
+ 3\nComputed from the lunar calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270520-buddha-jayanti---ubhauli@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Buddha Jayanti / Ubhauli *
+DESCRIPTION:Public holiday\nBS 2084 Jestha 6\nComputed from the lunar calen
+ dar\; the government notice for this year may differ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270529-republic-day@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:Republic Day
+DESCRIPTION:Public holiday\nBS 2084 Jestha 15\nFixed date
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270717-shrawan-sankranti@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+SUMMARY:Shrawan Sankranti
+DESCRIPTION:Festival / observance (not a public holiday)\nBS 2084 Shrawan 1
+ \nComputed from the lunar calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270718-guru-purnima@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:Guru Purnima
+DESCRIPTION:Festival / observance (not a public holiday)\nBS 2084 Shrawan 2
+ \nComputed from the lunar calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270801-ghanta-karna@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Ghanta Karna
+DESCRIPTION:Festival / observance (not a public holiday)\nBS 2084 Shrawan 1
+ 6\nComputed from the lunar calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270806-naag-panchami@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270807
+SUMMARY:Naag Panchami
+DESCRIPTION:Festival / observance (not a public holiday)\nBS 2084 Shrawan 2
+ 1\nComputed from the lunar calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270817-janai-purnima---raksha-bandhan@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:Janai Purnima / Raksha Bandhan *
+DESCRIPTION:Public holiday\nBS 2084 Bhadra 1\nComputed from the lunar calen
+ dar\; the government notice for this year may differ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270818-gai-jatra@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270819
+SUMMARY:Gai Jatra (Kathmandu Valley & Newar community) *
+DESCRIPTION:Public holiday\nBS 2084 Bhadra 2\nComputed from the lunar calen
+ dar\; the government notice for this year may differ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270824-shree-krishna-janmashtami@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270825
+SUMMARY:Shree Krishna Janmashtami *
+DESCRIPTION:Public holiday\nBS 2084 Bhadra 8\nComputed from the lunar calen
+ dar\; the government notice for this year may differ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270831-kushe-aunsi--father-s-day@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:Kushe Aunsi (Father's Day)
+DESCRIPTION:Festival / observance (not a public holiday)\nBS 2084 Bhadra 15
+ \nComputed from the lunar calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270903-haritalika-teej@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270904
+SUMMARY:Haritalika Teej (women) *
+DESCRIPTION:Public holiday\nBS 2084 Bhadra 18\nComputed from the lunar cale
+ ndar\; the government notice for this year may differ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270905-rishi-panchami@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:Rishi Panchami
+DESCRIPTION:Festival / observance (not a public holiday)\nBS 2084 Bhadra 20
+ \nComputed from the lunar calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270914-indra-jatra@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270915
+SUMMARY:Indra Jatra (Kathmandu Valley) *
+DESCRIPTION:Public holiday\nBS 2084 Bhadra 29\nComputed from the lunar cale
+ ndar\; the government notice for this year may differ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270919-constitution-day@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270920
+SUMMARY:Constitution Day
+DESCRIPTION:Public holiday\nBS 2084 Ashwin 3\nFixed date
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270923-jitiya-parva@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
+SUMMARY:Jitiya Parva (women who observe it) *
+DESCRIPTION:Public holiday\nBS 2084 Ashwin 7\nComputed from the lunar calen
+ dar\; the government notice for this year may differ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270930-ghatasthapana@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:Ghatasthapana *
+DESCRIPTION:Public holiday\nBS 2084 Ashwin 14\nComputed from the lunar cale
+ ndar\; the government notice for this year may differ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271006-dashain--fulpati@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271007
+SUMMARY:Dashain: Fulpati *
+DESCRIPTION:Public holiday\nBS 2084 Ashwin 20\nComputed from the lunar cale
+ ndar\; the government notice for this year may differ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271007-dashain--maha-ashtami@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271008
+SUMMARY:Dashain: Maha Ashtami *
+DESCRIPTION:Public holiday\nBS 2084 Ashwin 21\nComputed from the lunar cale
+ ndar\; the government notice for this year may differ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271009-dashain--maha-navami@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:Dashain: Maha Navami *
+DESCRIPTION:Public holiday\nBS 2084 Ashwin 23\nComputed from the lunar cale
+ ndar\; the government notice for this year may differ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271010-dashain--vijaya-dashami--tika@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+SUMMARY:Dashain: Vijaya Dashami (Tika) *
+DESCRIPTION:Public holiday\nBS 2084 Ashwin 24\nComputed from the lunar cale
+ ndar\; the government notice for this year may differ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271011-dashain--ekadashi@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:Dashain: Ekadashi *
+DESCRIPTION:Public holiday\nBS 2084 Ashwin 25\nComputed from the lunar cale
+ ndar\; the government notice for this year may differ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271015-kojagrat-purnima@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:Kojagrat Purnima
+DESCRIPTION:Festival / observance (not a public holiday)\nBS 2084 Ashwin 29
+ \nComputed from the lunar calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271027-tihar--kag-tihar@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271028
+SUMMARY:Tihar: Kag Tihar
+DESCRIPTION:Festival / observance (not a public holiday)\nBS 2084 Kartik 11
+ \nComputed from the lunar calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271028-tihar--kukur-tihar@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:Tihar: Kukur Tihar
+DESCRIPTION:Festival / observance (not a public holiday)\nBS 2084 Kartik 12
+ \nComputed from the lunar calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271029-tihar--laxmi-puja@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:Tihar: Laxmi Puja *
+DESCRIPTION:Public holiday\nBS 2084 Kartik 13\nComputed from the lunar cale
+ ndar\; the government notice for this year may differ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271030-tihar--govardhan-puja---mha-puja@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+SUMMARY:Tihar: Govardhan Puja / Mha Puja *
+DESCRIPTION:Public holiday\nBS 2084 Kartik 14\nComputed from the lunar cale
+ ndar\; the government notice for this year may differ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271031-tihar--bhai-tika@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:Tihar: Bhai Tika *
+DESCRIPTION:Public holiday\nBS 2084 Kartik 15\nComputed from the lunar cale
+ ndar\; the government notice for this year may differ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271104-chhath-parva@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:Chhath Parva *
+DESCRIPTION:Public holiday\nBS 2084 Kartik 19\nComputed from the lunar cale
+ ndar\; the government notice for this year may differ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271203-international-day-of-persons-with-disabilities@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20271203
+DTEND;VALUE=DATE:20271204
+SUMMARY:International Day of Persons with Disabilities (employees with disa
+ bilities)
+DESCRIPTION:Public holiday\nBS 2084 Mangsir 18\nFixed date
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271213-dhanya-purnima---udhauli---yomari-punhi@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
+SUMMARY:Dhanya Purnima / Udhauli / Yomari Punhi *
+DESCRIPTION:Public holiday\nBS 2084 Mangsir 28\nComputed from the lunar cal
+ endar\; the government notice for this year may differ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271225-christmas-day@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday\nBS 2084 Poush 10\nFixed date
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271230-tamu-lhosar@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20271230
+DTEND;VALUE=DATE:20271231
+SUMMARY:Tamu Lhosar
+DESCRIPTION:Public holiday\nBS 2084 Poush 15\nFixed date
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20280111-prithvi-jayanti---national-unity-day@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20280111
+DTEND;VALUE=DATE:20280112
+SUMMARY:Prithvi Jayanti / National Unity Day
+DESCRIPTION:Public holiday\nBS 2084 Poush 27\nFixed date
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20280114-maghe-sankranti---maghi@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20280114
+DTEND;VALUE=DATE:20280115
+SUMMARY:Maghe Sankranti / Maghi
+DESCRIPTION:Public holiday\nBS 2084 Magh 1\nFixed date
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20280127-sonam-lhosar@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20280127
+DTEND;VALUE=DATE:20280128
+SUMMARY:Sonam Lhosar *
+DESCRIPTION:Public holiday\nBS 2084 Magh 14\nComputed from the lunar calend
+ ar\; the government notice for this year may differ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20280129-martyrs--day@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20280129
+DTEND;VALUE=DATE:20280130
+SUMMARY:Martyrs' Day
+DESCRIPTION:Public holiday\nBS 2084 Magh 16\nFixed date
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20280201-basanta-panchami@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20280201
+DTEND;VALUE=DATE:20280202
+SUMMARY:Basanta Panchami (educational institutions) *
+DESCRIPTION:Public holiday\nBS 2084 Magh 19\nComputed from the lunar calend
+ ar\; the government notice for this year may differ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20280219-national-democracy-day@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20280219
+DTEND;VALUE=DATE:20280220
+SUMMARY:National Democracy Day
+DESCRIPTION:Public holiday\nBS 2084 Falgun 7\nFixed date
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20280223-maha-shivaratri@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20280223
+DTEND;VALUE=DATE:20280224
+SUMMARY:Maha Shivaratri *
+DESCRIPTION:Public holiday\nBS 2084 Falgun 11\nComputed from the lunar cale
+ ndar\; the government notice for this year may differ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20280226-gyalpo-lhosar@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20280226
+DTEND;VALUE=DATE:20280227
+SUMMARY:Gyalpo Lhosar *
+DESCRIPTION:Public holiday\nBS 2084 Falgun 14\nComputed from the lunar cale
+ ndar\; the government notice for this year may differ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20280308-international-women-s-day@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20280308
+DTEND;VALUE=DATE:20280309
+SUMMARY:International Women's Day
+DESCRIPTION:Public holiday\nBS 2084 Falgun 25\nFixed date
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20280310-fagu-purnima--holi---hills@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20280310
+DTEND;VALUE=DATE:20280311
+SUMMARY:Fagu Purnima (Holi)\, hills (hill & mountain districts) *
+DESCRIPTION:Public holiday\nBS 2084 Falgun 27\nComputed from the lunar cale
+ ndar\; the government notice for this year may differ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20280311-fagu-purnima--holi---terai@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20280311
+DTEND;VALUE=DATE:20280312
+SUMMARY:Fagu Purnima (Holi)\, Terai (Terai districts) *
+DESCRIPTION:Public holiday\nBS 2084 Falgun 28\nComputed from the lunar cale
+ ndar\; the government notice for this year may differ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20280326-ghode-jatra@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20280326
+DTEND;VALUE=DATE:20280327
+SUMMARY:Ghode Jatra (Kathmandu Valley) *
+DESCRIPTION:Public holiday\nBS 2084 Chaitra 13\nComputed from the lunar cal
+ endar\; the government notice for this year may differ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20280403-chaite-dashain@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20280403
+DTEND;VALUE=DATE:20280404
+SUMMARY:Chaite Dashain
+DESCRIPTION:Festival / observance (not a public holiday)\nBS 2084 Chaitra 2
+ 1\nComputed from the lunar calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20280404-ram-navami@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20280404
+DTEND;VALUE=DATE:20280405
+SUMMARY:Ram Navami
+DESCRIPTION:Festival / observance (not a public holiday)\nBS 2084 Chaitra 2
+ 2\nComputed from the lunar calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20280413-nepali-new-year@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20280413
+DTEND;VALUE=DATE:20280414
+SUMMARY:Nepali New Year
+DESCRIPTION:Public holiday\nBS 2085 Baisakh 1\nFixed date
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20280501-international-workers--day@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20280501
+DTEND;VALUE=DATE:20280502
+SUMMARY:International Workers' Day
+DESCRIPTION:Public holiday\nBS 2085 Baisakh 19\nFixed date
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20280508-buddha-jayanti---ubhauli@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20280508
+DTEND;VALUE=DATE:20280509
+SUMMARY:Buddha Jayanti / Ubhauli *
+DESCRIPTION:Public holiday\nBS 2085 Baisakh 26\nComputed from the lunar cal
+ endar\; the government notice for this year may differ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20280528-republic-day@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20280528
+DTEND;VALUE=DATE:20280529
+SUMMARY:Republic Day
+DESCRIPTION:Public holiday\nBS 2085 Jestha 15\nFixed date
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20280706-guru-purnima@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20280706
+DTEND;VALUE=DATE:20280707
+SUMMARY:Guru Purnima
+DESCRIPTION:Festival / observance (not a public holiday)\nBS 2085 Asar 22\n
+ Computed from the lunar calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20280716-shrawan-sankranti@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20280716
+DTEND;VALUE=DATE:20280717
+SUMMARY:Shrawan Sankranti
+DESCRIPTION:Festival / observance (not a public holiday)\nBS 2085 Shrawan 1
+ \nComputed from the lunar calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20280721-ghanta-karna@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20280721
+DTEND;VALUE=DATE:20280722
+SUMMARY:Ghanta Karna
+DESCRIPTION:Festival / observance (not a public holiday)\nBS 2085 Shrawan 6
+ \nComputed from the lunar calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20280726-naag-panchami@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20280726
+DTEND;VALUE=DATE:20280727
+SUMMARY:Naag Panchami
+DESCRIPTION:Festival / observance (not a public holiday)\nBS 2085 Shrawan 1
+ 1\nComputed from the lunar calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20280805-janai-purnima---raksha-bandhan@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20280805
+DTEND;VALUE=DATE:20280806
+SUMMARY:Janai Purnima / Raksha Bandhan *
+DESCRIPTION:Public holiday\nBS 2085 Shrawan 21\nComputed from the lunar cal
+ endar\; the government notice for this year may differ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20280806-gai-jatra@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20280806
+DTEND;VALUE=DATE:20280807
+SUMMARY:Gai Jatra (Kathmandu Valley & Newar community) *
+DESCRIPTION:Public holiday\nBS 2085 Shrawan 22\nComputed from the lunar cal
+ endar\; the government notice for this year may differ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20280813-shree-krishna-janmashtami@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20280813
+DTEND;VALUE=DATE:20280814
+SUMMARY:Shree Krishna Janmashtami *
+DESCRIPTION:Public holiday\nBS 2085 Shrawan 29\nComputed from the lunar cal
+ endar\; the government notice for this year may differ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20280820-kushe-aunsi--father-s-day@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20280820
+DTEND;VALUE=DATE:20280821
+SUMMARY:Kushe Aunsi (Father's Day)
+DESCRIPTION:Festival / observance (not a public holiday)\nBS 2085 Bhadra 4\
+ nComputed from the lunar calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20280822-haritalika-teej@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20280822
+DTEND;VALUE=DATE:20280823
+SUMMARY:Haritalika Teej (women) *
+DESCRIPTION:Public holiday\nBS 2085 Bhadra 6\nComputed from the lunar calen
+ dar\; the government notice for this year may differ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20280824-rishi-panchami@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20280824
+DTEND;VALUE=DATE:20280825
+SUMMARY:Rishi Panchami
+DESCRIPTION:Festival / observance (not a public holiday)\nBS 2085 Bhadra 8\
+ nComputed from the lunar calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20280902-indra-jatra@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20280902
+DTEND;VALUE=DATE:20280903
+SUMMARY:Indra Jatra (Kathmandu Valley) *
+DESCRIPTION:Public holiday\nBS 2085 Bhadra 17\nComputed from the lunar cale
+ ndar\; the government notice for this year may differ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20280912-jitiya-parva@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20280912
+DTEND;VALUE=DATE:20280913
+SUMMARY:Jitiya Parva (women who observe it) *
+DESCRIPTION:Public holiday\nBS 2085 Bhadra 27\nComputed from the lunar cale
+ ndar\; the government notice for this year may differ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20280918-constitution-day@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20280918
+DTEND;VALUE=DATE:20280919
+SUMMARY:Constitution Day
+DESCRIPTION:Public holiday\nBS 2085 Ashwin 3\nFixed date
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20280919-ghatasthapana@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20280919
+DTEND;VALUE=DATE:20280920
+SUMMARY:Ghatasthapana *
+DESCRIPTION:Public holiday\nBS 2085 Ashwin 4\nComputed from the lunar calen
+ dar\; the government notice for this year may differ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20280925-dashain--fulpati@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20280925
+DTEND;VALUE=DATE:20280926
+SUMMARY:Dashain: Fulpati *
+DESCRIPTION:Public holiday\nBS 2085 Ashwin 10\nComputed from the lunar cale
+ ndar\; the government notice for this year may differ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20280926-dashain--maha-ashtami@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20280926
+DTEND;VALUE=DATE:20280927
+SUMMARY:Dashain: Maha Ashtami *
+DESCRIPTION:Public holiday\nBS 2085 Ashwin 11\nComputed from the lunar cale
+ ndar\; the government notice for this year may differ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20280927-dashain--maha-navami@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20280927
+DTEND;VALUE=DATE:20280928
+SUMMARY:Dashain: Maha Navami *
+DESCRIPTION:Public holiday\nBS 2085 Ashwin 12\nComputed from the lunar cale
+ ndar\; the government notice for this year may differ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20280928-dashain--vijaya-dashami--tika@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20280928
+DTEND;VALUE=DATE:20280929
+SUMMARY:Dashain: Vijaya Dashami (Tika) *
+DESCRIPTION:Public holiday\nBS 2085 Ashwin 13\nComputed from the lunar cale
+ ndar\; the government notice for this year may differ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20280929-dashain--ekadashi@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20280929
+DTEND;VALUE=DATE:20280930
+SUMMARY:Dashain: Ekadashi *
+DESCRIPTION:Public holiday\nBS 2085 Ashwin 14\nComputed from the lunar cale
+ ndar\; the government notice for this year may differ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20281003-kojagrat-purnima@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20281003
+DTEND;VALUE=DATE:20281004
+SUMMARY:Kojagrat Purnima
+DESCRIPTION:Festival / observance (not a public holiday)\nBS 2085 Ashwin 18
+ \nComputed from the lunar calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20281016-tihar--kag-tihar@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20281016
+DTEND;VALUE=DATE:20281017
+SUMMARY:Tihar: Kag Tihar
+DESCRIPTION:Festival / observance (not a public holiday)\nBS 2085 Ashwin 31
+ \nComputed from the lunar calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20281017-tihar--kukur-tihar@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20281017
+DTEND;VALUE=DATE:20281018
+SUMMARY:Tihar: Kukur Tihar
+DESCRIPTION:Festival / observance (not a public holiday)\nBS 2085 Kartik 1\
+ nComputed from the lunar calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20281017-tihar--laxmi-puja@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20281017
+DTEND;VALUE=DATE:20281018
+SUMMARY:Tihar: Laxmi Puja *
+DESCRIPTION:Public holiday\nBS 2085 Kartik 1\nComputed from the lunar calen
+ dar\; the government notice for this year may differ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20281018-tihar--govardhan-puja---mha-puja@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20281018
+DTEND;VALUE=DATE:20281019
+SUMMARY:Tihar: Govardhan Puja / Mha Puja *
+DESCRIPTION:Public holiday\nBS 2085 Kartik 2\nComputed from the lunar calen
+ dar\; the government notice for this year may differ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20281019-tihar--bhai-tika@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20281019
+DTEND;VALUE=DATE:20281020
+SUMMARY:Tihar: Bhai Tika *
+DESCRIPTION:Public holiday\nBS 2085 Kartik 3\nComputed from the lunar calen
+ dar\; the government notice for this year may differ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20281023-chhath-parva@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20281023
+DTEND;VALUE=DATE:20281024
+SUMMARY:Chhath Parva *
+DESCRIPTION:Public holiday\nBS 2085 Kartik 7\nComputed from the lunar calen
+ dar\; the government notice for this year may differ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20281202-dhanya-purnima---udhauli---yomari-punhi@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20281202
+DTEND;VALUE=DATE:20281203
+SUMMARY:Dhanya Purnima / Udhauli / Yomari Punhi *
+DESCRIPTION:Public holiday\nBS 2085 Mangsir 17\nComputed from the lunar cal
+ endar\; the government notice for this year may differ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20281203-international-day-of-persons-with-disabilities@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20281203
+DTEND;VALUE=DATE:20281204
+SUMMARY:International Day of Persons with Disabilities (employees with disa
+ bilities)
+DESCRIPTION:Public holiday\nBS 2085 Mangsir 18\nFixed date
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20281225-christmas-day@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20281225
+DTEND;VALUE=DATE:20281226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday\nBS 2085 Poush 10\nFixed date
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20281230-tamu-lhosar@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20281230
+DTEND;VALUE=DATE:20281231
+SUMMARY:Tamu Lhosar
+DESCRIPTION:Public holiday\nBS 2085 Poush 15\nFixed date
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20290111-prithvi-jayanti---national-unity-day@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20290111
+DTEND;VALUE=DATE:20290112
+SUMMARY:Prithvi Jayanti / National Unity Day
+DESCRIPTION:Public holiday\nBS 2085 Poush 27\nFixed date
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20290114-maghe-sankranti---maghi@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20290114
+DTEND;VALUE=DATE:20290115
+SUMMARY:Maghe Sankranti / Maghi
+DESCRIPTION:Public holiday\nBS 2085 Magh 1\nFixed date
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20290115-sonam-lhosar@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20290115
+DTEND;VALUE=DATE:20290116
+SUMMARY:Sonam Lhosar *
+DESCRIPTION:Public holiday\nBS 2085 Magh 2\nComputed from the lunar calenda
+ r\; the government notice for this year may differ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20290119-basanta-panchami@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20290119
+DTEND;VALUE=DATE:20290120
+SUMMARY:Basanta Panchami (educational institutions) *
+DESCRIPTION:Public holiday\nBS 2085 Magh 6\nComputed from the lunar calenda
+ r\; the government notice for this year may differ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20290129-martyrs--day@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20290129
+DTEND;VALUE=DATE:20290130
+SUMMARY:Martyrs' Day
+DESCRIPTION:Public holiday\nBS 2085 Magh 16\nFixed date
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20290211-maha-shivaratri@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20290211
+DTEND;VALUE=DATE:20290212
+SUMMARY:Maha Shivaratri *
+DESCRIPTION:Public holiday\nBS 2085 Magh 29\nComputed from the lunar calend
+ ar\; the government notice for this year may differ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20290214-gyalpo-lhosar@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20290214
+DTEND;VALUE=DATE:20290215
+SUMMARY:Gyalpo Lhosar *
+DESCRIPTION:Public holiday\nBS 2085 Falgun 2\nComputed from the lunar calen
+ dar\; the government notice for this year may differ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20290219-national-democracy-day@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20290219
+DTEND;VALUE=DATE:20290220
+SUMMARY:National Democracy Day
+DESCRIPTION:Public holiday\nBS 2085 Falgun 7\nFixed date
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20290228-fagu-purnima--holi---hills@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20290228
+DTEND;VALUE=DATE:20290301
+SUMMARY:Fagu Purnima (Holi)\, hills (hill & mountain districts) *
+DESCRIPTION:Public holiday\nBS 2085 Falgun 16\nComputed from the lunar cale
+ ndar\; the government notice for this year may differ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20290301-fagu-purnima--holi---terai@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20290301
+DTEND;VALUE=DATE:20290302
+SUMMARY:Fagu Purnima (Holi)\, Terai (Terai districts) *
+DESCRIPTION:Public holiday\nBS 2085 Falgun 17\nComputed from the lunar cale
+ ndar\; the government notice for this year may differ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20290308-international-women-s-day@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20290308
+DTEND;VALUE=DATE:20290309
+SUMMARY:International Women's Day
+DESCRIPTION:Public holiday\nBS 2085 Falgun 24\nFixed date
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20290315-ghode-jatra@nepali-patro
+DTSTAMP:20261221T115357Z
+DTSTART;VALUE=DATE:20290315
+DTEND;VALUE=DATE:20290316
+SUMMARY:Ghode Jatra (Kathmandu Valley) *
+DESCRIPTION:Public holiday\nBS 2085 Chaitra 1\nComputed from the lunar cale
+ ndar\; the government notice for this year may differ.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
