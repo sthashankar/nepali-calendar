@@ -5,6 +5,7 @@ Lunar months are amanta (new moon to new moon), named by the sidereal sign the S
 is in at the opening new moon (Lahiri ayanamsa); a month with no sankranti is adhik.
 """
 import datetime as dt
+import json
 import math
 import sys
 
@@ -340,11 +341,43 @@ def calendar(name, desc, color, events):
     return "\r\n".join(fold(l) for l in lines) + "\r\n"
 
 
+SHORT = {"International Workers' Day": "Labour Day", "International Women's Day": "Women's Day",
+         "International Day of Persons with Disabilities": "Disability Day", "Shree Krishna Janmashtami": "Janmashtami",
+         "Prithvi Jayanti / National Unity Day": "Prithvi Jayanti", "Fagu Purnima (Holi), hills": "Holi (hills)",
+         "Fagu Purnima (Holi), Terai": "Holi (Terai)", "Dhanya Purnima / Udhauli / Yomari Punhi": "Yomari Punhi",
+         "National Democracy Day": "Democracy Day"}
+
+
+def short_name(name):
+    if name in SHORT:
+        return SHORT[name]
+    for p in ("Dashain: ", "Tihar: "):
+        name = name.removeprefix(p)
+    return name.split(" (")[0].split(" / ")[0]
+
+
+def widget_data(start, wdays, hol):
+    """Compact feed for the iPhone widget: 1 char per day for tithi and lunar month."""
+    bs, prev = [], None
+    for b, *_ in wdays:
+        if (b.year, b.month) != prev:
+            bs.append([b.year, b.month, b.day, 0])
+            prev = (b.year, b.month)
+        bs[-1][3] += 1
+    return {
+        "v": 1, "start": start.isoformat(), "bs": bs,
+        "tithi": "".join(chr(64 + t) for _, t, _, _ in wdays),           # A=1 .. ^=30
+        "lunar": "".join((chr(65 + i) if a else chr(97 + i)) for _, _, i, a in wdays),  # a=Chaitra; capital = adhik
+        "holidays": [[d.isoformat(), short_name(n), 0 if s == "observance" else 1]
+                     for d, n, s, _ in hol if not n.endswith(" holiday") and n != "Shrawan Sankranti"],
+    }
+
+
 def main(first_bs=2083, last_bs=2085, outdir="."):
     start, end = bs_to_ad(first_bs, 1, 1), bs_to_ad(last_bs + 1, 1, 1)
     lunar = LunarCalendar(start, end)
 
-    daily_ne, daily_en = [], []
+    daily_ne, daily_en, wdays = [], [], []
     d = start
     while d < end:
         bs = nd.date.from_datetime_date(d)
@@ -370,6 +403,7 @@ def main(first_bs=2083, last_bs=2085, outdir="."):
         daily_en.append((uid, d, f"{BS_MONTHS_EN[bs.month-1]} {bs.day} · {tn_en}",
                          f"BS {bs.year} {BS_MONTHS_EN[bs.month-1]} {bs.day}\n{lm_en} {pak_en} {tn_en}\n"
                          f"Tithi at Kathmandu sunrise ({to_npt(sr):%H:%M}); ends {end_txt} NPT"))
+        wdays.append((bs, t, pidx, adhik))
         d += dt.timedelta(days=1)
 
     hol = []
@@ -395,6 +429,8 @@ def main(first_bs=2083, last_bs=2085, outdir="."):
         "nepali-patro-en.ics": calendar("Nepali Calendar", "Bikram Sambat date and tithi (Kathmandu sunrise)", "#C8102E", daily_en),
         "nepal-holidays.ics": calendar("Nepal Holidays", "Public holidays and festivals of Nepal. * = provisional (computed)", "#003893", hol_events),
     }
+    with open(f"{outdir}/widget-data.json", "w", encoding="utf-8") as f:
+        json.dump(widget_data(start, wdays, hol), f, ensure_ascii=False, separators=(",", ":"))
     for fn, body in files.items():
         with open(f"{outdir}/{fn}", "w", encoding="utf-8", newline="") as f:
             f.write(body)
