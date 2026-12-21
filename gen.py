@@ -388,7 +388,7 @@ def main(first_bs=2083, last_bs=2085, outdir="."):
         pak_ne, tn_ne = tithi_name(t, "ne")
         pak_en, tn_en = tithi_name(t, "en")
         # Nepal names the month of a Krishna-paksha tithi by the following (purnimanta) month
-        pidx = (midx + 1) % 12 if t > 15 else midx
+        pidx = (midx + 1) % 12 if t > 15 and not adhik else midx
         lm_ne = ("अधिक " if adhik else "") + LUNAR_NE[pidx]
         lm_en = ("Adhik " if adhik else "") + LUNAR_EN[pidx]
         end_txt = f"{ends:%a %d %b %H:%M}"
